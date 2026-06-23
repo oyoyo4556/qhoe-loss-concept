@@ -81,7 +81,7 @@ $$\frac{\partial \text{Loss}}{\partial \epsilon} \approx (x-t)^2 - 0.5 + 0.5 = (
 
 以下は、`QHOELoss` を用いて実際に学習を回した際のエポックにおける、予測誤差（横軸）とモデルが吐き出した  $\epsilon$ （縦軸）の散布図です。
 
-<img src="./Epoch25400_3838.png" width="500px" alt="QHOELoss Phenomenon">
+<img src="./img/Epoch25400_3838.png" width="500px" alt="QHOELoss Phenomenon">
 
 * **確信相（中央の竜巻タワー）**: 予測誤差が $0$ に近づくにつれ、エントロピー最小化の圧力が最大化し、 $\epsilon$  が垂直に突き抜ける「結晶化」が自律的に発生しています。
 * **不確実相（裾野のスカート）**: モデルが現状の表現力では予測不能と判断したエッジケース（外れ値やノイズ）は、 $\epsilon \approx 0.001$  辺りの極低温フロアにベタっと張り付き、「熱運動」として綺麗に外側に分離されています。
